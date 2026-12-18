@@ -1,0 +1,506 @@
+{
+  "id": "vanishing5min",
+  "title": "消失的五分鐘",
+  "canvas": [
+    960,
+    540
+  ],
+  "roles": [
+    {
+      "id": "abei",
+      "name": "阿北"
+    },
+    {
+      "id": "aan",
+      "name": "阿安"
+    },
+    {
+      "id": "ayang",
+      "name": "阿洋"
+    },
+    {
+      "id": "aguan",
+      "name": "阿館"
+    }
+  ],
+  "roleMerge": {
+    "2": [
+      [
+        "abei",
+        "aguan"
+      ],
+      [
+        "aan",
+        "ayang"
+      ]
+    ],
+    "3": [
+      [
+        "abei",
+        "aguan"
+      ],
+      [
+        "aan"
+      ],
+      [
+        "ayang"
+      ]
+    ]
+  },
+  "images": {
+    "title": "img/bg/00_title.jpg",
+    "road": "img/bg/01_road.jpg",
+    "fog": "img/bg/02_fog.jpg",
+    "forest": "img/bg/03_forest.jpg",
+    "car": "img/bg/04_car.jpg",
+    "panic": "img/bg/05_panic.jpg",
+    "crash": "img/bg/06_crash.jpg",
+    "mirror_left": "img/mirror/left_mirror.jpg",
+    "mirror_left_real": "img/mirror/left_real.jpg",
+    "mirror_rear": "img/mirror/rear_mirror.jpg",
+    "mirror_right": "img/mirror/right_mirror.jpg"
+  },
+  "acts": [
+    {
+      "id": "act1",
+      "image": "road",
+      "introDialog": "d_act1",
+      "puzzleId": null,
+      "outroDialog": null,
+      "next": "act2"
+    },
+    {
+      "id": "act2",
+      "image": "fog",
+      "overlay": "FOG",
+      "introDialog": "d_act2",
+      "puzzleId": null,
+      "outroDialog": null,
+      "next": "act3"
+    },
+    {
+      "id": "act3",
+      "image": "forest",
+      "overlay": "BLACK_MIST",
+      "introDialog": "d_act3_intro",
+      "puzzleId": "p_forest",
+      "outroDialog": "d_act3_solved",
+      "next": "act4"
+    },
+    {
+      "id": "act4",
+      "image": "car",
+      "overlay": "FROST",
+      "introDialog": "d_act4_intro",
+      "puzzleId": "p_mirror",
+      "outroDialog": "d_act4_solved",
+      "next": "act5"
+    },
+    {
+      "id": "act5",
+      "image": "panic",
+      "overlay": null,
+      "introDialog": "d_act5",
+      "puzzleId": null,
+      "outroDialog": null,
+      "next": "END"
+    }
+  ],
+  "dialogs": [
+    {
+      "id": "d_act1",
+      "lines": [
+        {
+          "speaker": "阿館",
+          "text": "今天難得大家出來玩很開心ㄟ"
+        },
+        {
+          "speaker": "阿北",
+          "text": "我覺得還好"
+        },
+        {
+          "speaker": "阿洋",
+          "text": "阿北你不要潑阿館冷水啦。"
+        },
+        {
+          "speaker": "阿北",
+          "text": "為什麼不能，阿館中槍的傷口不是好了嗎"
+        },
+        {
+          "speaker": "阿洋",
+          "text": "不是真的潑冷水啦，是不要掃興的意思"
+        },
+        {
+          "speaker": "阿北",
+          "text": "原來是這樣"
+        },
+        {
+          "speaker": "阿洋",
+          "text": "ㄟ，話說這邊山路要小心開，這邊很常有死亡車禍"
+        },
+        {
+          "speaker": "阿北",
+          "text": "是因為山羌嗎"
+        },
+        {
+          "speaker": "阿館",
+          "text": "我會好好開，但可以不要再說三槍的事了嗎。。。"
+        },
+        {
+          "speaker": "阿洋",
+          "text": "聽說常常有人開到這附近就車子失靈。"
+        },
+        {
+          "speaker": "阿館",
+          "text": "乾，怎麼起霧了，這樣很難開捏"
+        },
+        {
+          "speaker": "阿安",
+          "text": "欸！告示牌怎麼變紅的"
+        }
+      ]
+    },
+    {
+      "id": "d_act2",
+      "lines": [
+        {
+          "speaker": "導航",
+          "text": "道路最低限速１２０公里，請加快速度。"
+        },
+        {
+          "speaker": "阿洋",
+          "text": "．．．三小阿，這導航壞了吧"
+        },
+        {
+          "speaker": "阿北",
+          "text": "要不要先停下來等霧散掉？"
+        },
+        {
+          "speaker": "阿館",
+          "text": "也只能這樣了，至少安全一點。"
+        },
+        {
+          "speaker": "旁白",
+          "text": "四人下車查看四周狀況"
+        },
+        {
+          "speaker": "阿北",
+          "text": "我突然想到前陣子在煎魚的時候，有客人跟我說這邊本來就很陰，結果還一直出車禍"
+        },
+        {
+          "speaker": "阿北",
+          "text": "怨念累積成一隻摩型啊了，叫我要來就小心一點。"
+        },
+        {
+          "speaker": "阿館",
+          "text": "你不早說，我們就不開這條"
+        },
+        {
+          "speaker": "旁白",
+          "text": "一陣大霧遮蔽視線",
+          "effect": "FOG_THICK"
+        },
+        {
+          "speaker": "阿安",
+          "text": "欸？車子呢？"
+        },
+        {
+          "speaker": "阿館",
+          "text": "靠邀阿，車子還能不見喔，什麼摩型啊，出來輸贏阿"
+        },
+        {
+          "speaker": "阿洋",
+          "text": "看來我們只能去找車了，順便等霧停"
+        },
+        {
+          "speaker": "旁白",
+          "text": "道路旁邊的森林發出喇叭聲"
+        },
+        {
+          "speaker": "阿北",
+          "text": "看來在森林裡，我們一起進去找"
+        },
+        {
+          "speaker": "其他三人",
+          "text": "沒問題"
+        }
+      ]
+    },
+    {
+      "id": "d_act3_intro",
+      "lines": [
+        {
+          "speaker": "阿安",
+          "text": "這霧大到根本看不到路，前面有四條岔路，每個路口地上都插著白蠟燭跟紙錢"
+        },
+        {
+          "speaker": "阿館",
+          "text": "靠，有夠毛的，剩不到三分鐘，隨便挑一條路衝啦！"
+        },
+        {
+          "speaker": "阿北",
+          "text": "你再耍憨我就再開你一槍，走錯會被困死在鬼打牆裡面！路邊石頭上有刻字，要我們同時比對樹上的東西跟地上蠟燭、紙錢的數量！"
+        },
+        {
+          "speaker": "阿洋",
+          "text": "三個條件要全部符合才是生路，大家快分頭數每個路口的蠟燭跟紙錢有幾個，時間快到了！"
+        }
+      ]
+    },
+    {
+      "id": "d_act3_solved",
+      "lines": [
+        {
+          "speaker": "系統",
+          "text": "四人朝正確方向狂奔，濃霧瞬間散去，車子停在前方空地。"
+        },
+        {
+          "speaker": "阿安",
+          "text": "呼……差點走進死路！"
+        },
+        {
+          "speaker": "阿北",
+          "text": "阿館你是不是偷尿褲子，我看妳都快哭出來了"
+        },
+        {
+          "speaker": "阿館",
+          "text": "靠腰喔！誰偷尿褲子啦！那是剛剛霧太大沾到露水好不好！"
+        }
+      ]
+    },
+    {
+      "id": "d_act4_intro",
+      "lines": [
+        {
+          "speaker": "阿安",
+          "text": "終於找到車子了。"
+        },
+        {
+          "speaker": "阿洋",
+          "text": "等等，裡面好像有人。"
+        },
+        {
+          "speaker": "阿館",
+          "text": "這樣誰敢進去阿！喂！裡面的給老子滾出來喔！",
+          "effect": "FROST_CRACK"
+        },
+        {
+          "speaker": "阿北",
+          "text": "不要狗叫啦，這台車被鬼遮眼困住了，螢幕在倒數兩分鐘，等白霜把整台車封死我們就走不了了！"
+        },
+        {
+          "speaker": "阿安",
+          "text": "「請於兩分鐘內比對三面鏡子並輸入三位數密碼：第一碼，左後照鏡中舉手揮手的路人數加上白色鬼影數；第二碼，車內後視鏡中沒被黑影擋住的車窗血手印數；第三碼，三面鏡中鬼影、黑影、血手印與地面異常（含路面紅色血跡）的總數，路人不算。」"
+        },
+        {
+          "speaker": "阿館",
+          "text": "靠，看左後照鏡！我們後面不知道什麼時候站了一排鬼在招手"
+        },
+        {
+          "speaker": "阿北",
+          "text": "幹超噁，車內後視鏡裡面印滿了血手印，還有幾扇窗被車裡的黑影擋住了，"
+        },
+        {
+          "speaker": "阿洋",
+          "text": "右後照鏡也是阿，快把三面鏡子裡不該出現的東西全算進去，豬大哥保佑我我不想死!"
+        },
+        {
+          "speaker": "阿館",
+          "text": "豬大哥才沒死!"
+        },
+        {
+          "speaker": "阿安",
+          "text": "不要屁話了!趕快想辦法跑啊"
+        }
+      ]
+    },
+    {
+      "id": "d_act4_solved",
+      "lines": [
+        {
+          "speaker": "阿北",
+          "text": "這個摩型啊真難搞，終於可以走了"
+        },
+        {
+          "speaker": "阿館",
+          "text": "你們先往剛剛的路那邊走，我自己把車開出去，這邊路太爛，你們上車會太重"
+        }
+      ]
+    },
+    {
+      "id": "d_act5",
+      "lines": [
+        {
+          "speaker": "阿館",
+          "text": "媽的有夠難開的，快上車"
+        },
+        {
+          "speaker": "旁白",
+          "text": "三人上車後繼續行駛"
+        },
+        {
+          "speaker": "阿館",
+          "text": "剛剛一堆樹根，有夠難開的"
+        },
+        {
+          "speaker": "阿館",
+          "text": "而且快沒油了，幫我找一下加油站"
+        },
+        {
+          "speaker": "阿館",
+          "text": "你們幹嘛都不說話？"
+        },
+        {
+          "speaker": "其他三人",
+          "text": "到...縣...請加..."
+        },
+        {
+          "speaker": "阿館",
+          "text": "到哪一個縣要加？"
+        },
+        {
+          "speaker": "其他三人",
+          "text": "（大聲）道路最低限速１２０公里，請加快速度"
+        },
+        {
+          "speaker": "阿館",
+          "text": "幹你們聰三小，不要壓我油門"
+        }
+      ]
+    }
+  ],
+  "endings": [
+    {
+      "id": "bad_end",
+      "when": "WIN",
+      "image": "crash",
+      "overlay": null,
+      "text": "車子衝出柵欄，墜入山谷\n——BAD END：消失的五分鐘"
+    },
+    {
+      "id": "lost_forest",
+      "when": "FAIL:p_forest",
+      "image": "forest",
+      "overlay": "BLACK_MIST",
+      "text": "黑霧吞沒了所有路口，四人被永遠困在鬼打牆裡。\n——GAME OVER"
+    },
+    {
+      "id": "lost_frost",
+      "when": "FAIL:p_mirror",
+      "image": "car",
+      "overlay": "FROST",
+      "text": "白霜封死了整台車，再也沒有人走出這片森林。\n——GAME OVER"
+    }
+  ],
+  "sprites": {
+    "candle": "img/sprite/candle.png",
+    "joss_paper": "img/sprite/joss_paper.png",
+    "stele": "img/sprite/stele.png",
+    "破舊草人": "img/sprite/straw_doll.png",
+    "黃色符咒": "img/sprite/talisman.png",
+    "紅色麻繩": "img/sprite/red_rope.png",
+    "ghost": "img/sprite/ghost.png",
+    "handprint": "img/sprite/handprint.png",
+    "shadow_rear": "img/sprite/shadow_rear.png",
+    "血腳印": "img/sprite/footprint.png",
+    "散落冥紙": "img/sprite/scatter_paper.png",
+    "窺視鬼頭": "img/sprite/pale_head.png"
+  },
+  "layout": {
+    "_note": "960x540 座標 [x,y,w,h]，為依原圖估計的初始值，接 UI 時再微調",
+    "forest": {
+      "treeItem": [
+        600,
+        140,
+        140,
+        180
+      ],
+      "candles": [
+        260,
+        400,
+        300,
+        110
+      ],
+      "papers": [
+        560,
+        430,
+        300,
+        90
+      ],
+      "stele": [
+        110,
+        265,
+        125,
+        200
+      ]
+    },
+    "mirror_left": {
+      "glass": [
+        285,
+        150,
+        360,
+        240
+      ],
+      "ghosts": [
+        300,
+        158,
+        320,
+        70
+      ]
+    },
+    "mirror_rear": {
+      "glass": [
+        135,
+        165,
+        690,
+        240
+      ],
+      "shadowRear": [
+        555,
+        215,
+        170,
+        165
+      ],
+      "windows": {
+        "passenger": [
+          150,
+          190,
+          150,
+          120
+        ],
+        "rearLeft": [
+          330,
+          190,
+          150,
+          120
+        ],
+        "blocked": [
+          575,
+          245,
+          130,
+          85
+        ]
+      }
+    },
+    "mirror_right": {
+      "glass": [
+        315,
+        120,
+        285,
+        330
+      ],
+      "anomalies": [
+        360,
+        250,
+        250,
+        140
+      ]
+    },
+    "timer": [
+      830,
+      15,
+      110,
+      50
+    ]
+  }
+}

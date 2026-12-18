@@ -1,0 +1,136 @@
+[
+  {
+    "id": "p_forest",
+    "generator": "FOREST_PATH",
+    "timeLimitSec": 180,
+    "wrongPenaltySec": 20,
+    "solverRole": "abei",
+    "warning": "[鬼打牆警告：剩餘時間 3 分鐘] 岔路僅有一條通往生路，請依序符合下列三項條件找出正確路口：",
+    "rules": [
+      "地上「紙錢張數」必須大於「蠟燭根數」。",
+      "樹幹上不可出現「破舊草人」或「黃色符咒」。",
+      "地上「蠟燭與紙錢的總數」必須為「奇數」。"
+    ],
+    "params": {
+      "roads": {
+        "E": "aguan",
+        "W": "aan",
+        "N": "ayang"
+      },
+      "roadNames": {
+        "E": "東方路口",
+        "W": "西方路口",
+        "N": "北方路口"
+      },
+      "candles": [
+        1,
+        9
+      ],
+      "papers": [
+        1,
+        9
+      ],
+      "banned": [
+        "破舊草人",
+        "黃色符咒"
+      ],
+      "allowed": [
+        "紅色麻繩"
+      ]
+    },
+    "generateRule": "隨機選 1 條生路；生路須同時符合 3 條件（樹上物品必為紅色麻繩）；死路各違反一條不同條件；重抽直到恰好 1 條生路。排除物件固定為草人與符咒，與石碑圖文字一致。",
+    "hints": {
+      "wrong": "黑霧又逼近了一步……這條是死路！",
+      "correct": "霧裡傳來喇叭聲，就是這條！"
+    },
+    "onTimeout": "lost_forest",
+    "fixed": {
+      "_note": "有 fixed 就固定出這題（demo 用）；整段刪掉即恢復每局隨機",
+      "roads": {
+        "E": {
+          "item": "破舊草人",
+          "candles": 3,
+          "papers": 4
+        },
+        "W": {
+          "item": "紅色麻繩",
+          "candles": 2,
+          "papers": 5
+        },
+        "N": {
+          "item": "紅色麻繩",
+          "candles": 4,
+          "papers": 2
+        }
+      }
+    }
+  },
+  {
+    "id": "p_mirror",
+    "generator": "MIRROR_CODE",
+    "timeLimitSec": 120,
+    "wrongPenaltySec": 15,
+    "solverRole": "aan",
+    "warning": "[警告：寒霜即將封死車門，請於兩分鐘內比對鏡內外異常並輸入三位數密碼]",
+    "rules": [
+      "第一碼：左後照鏡中「舉手揮手的路人數」（現實中他們都沒揮手）加上「白色鬼影數」。",
+      "第二碼：車內後視鏡中，沒被黑影擋住的車窗上的血手印數（黑影後面的不算）。",
+      "第三碼：三面鏡中「鬼怪異常物」的總數，只算四種：白色鬼影、右後座黑影、血手印（含黑影後面的）、右鏡地面異常（血腳印、散落冥紙、路面那攤紅色血跡）。路人不算。"
+    ],
+    "params": {
+      "views": {
+        "LEFT": "aguan",
+        "REAR": "abei",
+        "RIGHT": "ayang"
+      },
+      "wavers": 3,
+      "extraShadow": 1,
+      "X": [
+        1,
+        4
+      ],
+      "C": [
+        0,
+        4
+      ],
+      "D": [
+        0,
+        4
+      ],
+      "E": [
+        0,
+        3
+      ],
+      "F": [
+        1,
+        3
+      ],
+      "anomalyPool": [
+        "血腳印",
+        "散落冥紙"
+      ],
+      "groundStain": 1
+    },
+    "formula": {
+      "d1": "wavers + X",
+      "d2": "C + D",
+      "d3": "X + extraShadow + C + D + E + F"
+    },
+    "generateRule": "三碼皆須為 0~9；超過就重抽。",
+    "hints": {
+      "wrong": "冰霜又往內爬了一大片……密碼不對！",
+      "correct": "冰面「喀」一聲裂開，車門鬆了！"
+    },
+    "onTimeout": "lost_frost",
+    "fixed": {
+      "_note": "有 fixed 就固定出這題（demo 用）；整段刪掉即恢復每局隨機",
+      "X": 2,
+      "C": 2,
+      "D": 1,
+      "E": 1,
+      "F": [
+        "血腳印"
+      ]
+    }
+  }
+]
